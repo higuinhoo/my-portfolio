@@ -1,9 +1,30 @@
 const btn = document.querySelector('.menu-icon');
-const sideBar = document.querySelector('.side-bar');
+const menuOverlay = document.querySelector('.menu-overlay');
+const body = document.body;
+const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
 
+const toggleMobileMenu = (forceState) => {
+  if (!btn || !menuOverlay) return;
+  const shouldOpen = typeof forceState === 'boolean' ? forceState : !menuOverlay.classList.contains('open');
+  btn.classList.toggle('active', shouldOpen);
+  menuOverlay.classList.toggle('open', shouldOpen);
+  body.classList.toggle('no-scroll', shouldOpen);
+  btn.setAttribute('aria-expanded', String(shouldOpen));
+  menuOverlay.setAttribute('aria-hidden', String(!shouldOpen));
+};
 
-btn.addEventListener('click', () => {
-  btn.classList.toggle('active');
+btn?.addEventListener('click', () => {
+  toggleMobileMenu();
+});
+
+mobileMenuLinks.forEach((link) => {
+  link.addEventListener('click', () => toggleMobileMenu(false));
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    toggleMobileMenu(false);
+  }
 });
 
 const reveals = document.querySelectorAll('.reveal');
