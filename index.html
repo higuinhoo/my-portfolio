@@ -3,195 +3,288 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Higor</title>
+  <title>Higor Samuel | Web Developer</title>
+  <meta name="description" content="Portfólio de Higor Samuel, web developer e estudante de Engenharia de Software na Universidade Católica de Brasília.">
+  <meta name="theme-color" content="#e2e2df">
+  <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-500-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles/reset.css">
   <link rel="stylesheet" href="styles/global.css">
-  <link rel="shortcut icon" href="assets/icon.svg" type="image/x-icon">
-  <link href="https://fonts.cdnfonts.com/css/satoshi?styles=135009,135004,135005,135006,135007,135008,135002,135003,135000,135001" rel="stylesheet">
+  <link rel="icon" href="data:,">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
   <div class="menu-overlay" aria-hidden="true">
     <nav class="mobile-menu" role="dialog" aria-label="Menu principal" id="mobile-menu">
       <ul>
+        <li><a href="#projects">projetos</a></li>
         <li><a href="#about-me">sobre mim</a></li>
         <li><a href="#education">formação</a></li>
         <li><a href="#technologies">tecnologias</a></li>
-        <li><a href="#projects">projetos</a></li>
         <li><a href="#contact">contato</a></li>
       </ul>
     </nav>
   </div>
-  <header class="reveal">
-    <nav class="navigation reveal">
-      <ul class="nav reveal">
-        <li class="links"><a href="#about-me">sobre mim</a></li>
-        <li class="links"><a href="#education">formação</a></li>
-        <li><a href="index.html"><img class="logo" src="assets/logo-full.svg" alt=""></a></li>
-        <li class="links"><a href="#technologies">tecnologias</a></li>
-        <li class="links"><a href="#projects">projetos</a></li>
-      </ul>
-      <button class="menu-icon" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
-        <svg xmlns="http://www.w3.org/2000/svg" id="Camada_2" data-name="Camada 2" viewBox="0 0 74.09 58.02">
-          <g id="Camada_1-2" data-name="Camada 1">
-            <path class="bar bar1" d="M.73,9.02C-.64,4.73-.09,2.78,2.38,1.61c1.92-.78,3.02-1.04,8.5-1.3,6.86-.52,23.87-.39,41.97.39,11.53.39,15.37.91,18.39,2.34,1.37.78,2.19,1.43,2.74,2.73.27,1.04,0,3.9-.55,5.2-.82,1.69-1.64,2.34-4.11,2.73-1.09.26-1.37.26-19.75.39-17.83,0-24.13.13-33.46.52-4.11.26-7.68.13-9.06,0-3.29-.52-5.48-2.34-6.31-5.59Z"/>
-            <path class="bar bar2" d="M.73,52.28c-1.37-4.29-.82-6.24,1.65-7.41,1.92-.78,3.02-1.04,8.5-1.3,6.86-.52,23.87-.39,41.97.39,11.53.39,15.37.91,18.39,2.34,1.37.78,2.19,1.43,2.74,2.73.27,1.04,0,3.9-.55,5.2-.82,1.69-1.64,2.34-4.11,2.73-1.09.26-1.37.26-19.75.39-17.83,0-24.13.13-33.46.52-4.11.26-7.68.13-9.06,0-3.29-.52-5.48-2.34-6.31-5.59Z"/>
-            <path class="bar bar3" d="M.73,30.65c-1.37-4.29-.82-6.24,1.65-7.41,1.92-.78,3.02-1.04,8.5-1.3,6.86-.52,23.87-.39,41.97.39,11.53.39,15.37.91,18.39,2.34,1.37.78,2.19,1.43,2.74,2.73.27,1.04,0,3.9-.55,5.2-.82,1.69-1.64,2.34-4.11,2.73-1.09.26-1.37.26-19.75.39-17.83,0-24.13.13-33.46.52-4.11.26-7.68.13-9.06,0-3.29-.52-5.48-2.34-6.31-5.59Z"/>
-          </g>
-        </svg>
-      </button>
 
-</nav>
+  <header class="site-header">
+    <div class="site-header__bar">
+      <a class="brand" href="#top" aria-label="Higor Samuel, início">Higor Samuel</a>
+      <nav class="site-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#projects">projetos</a></li>
+          <li><a href="#about-me">sobre mim</a></li>
+          <li><a href="#education">formação</a></li>
+          <li><a href="#technologies">tecnologias</a></li>
+          <li><a href="#contact">contato</a></li>
+        </ul>
+      </nav>
+      <button class="menu-icon" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+        <span class="menu-icon__bars" aria-hidden="true">
+          <span class="bar bar1"></span>
+          <span class="bar bar2"></span>
+          <span class="bar bar3"></span>
+        </span>
+      </button>
+    </div>
   </header>
 
-  <main class="padding reveal">
-      <h1>Higor Samuel</h1>
-      <h2>Web Developer</h2>
-  </main>
+  <main id="conteudo">
 
-  <div class="about-me padding reveal" id="about-me">
-    <div class="about-me-text">
-      <h2>sobre mim</h2>
-      <p>Meu nome é Higor Samuel e atualmente estudo Engenharia de Software na Universidade Católica de Brasília. Sou apaixonado por tecnologia e estou sempre em busca de aprender coisas novas. Com aprendizado rápido e execução confiável, adoro transformar ideias em projetos reais. Gosto de colaborar com outras pessoas e enfrentar desafios que me ajudam a crescer como desenvolvedor.</p>
-    </div>
-    <div class="my-image">
-      <img src="assets/me-desktop.png" alt="">
-    </div>
-  </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__panel">
+        <div class="hero__halftone" aria-hidden="true"></div>
 
-  <div class="education padding reveal" id="education">
-    <div class="education-text">
-      <h2>formação</h2>
-      <h3>Universidade Católica De Brasília - UCB</h3>
-      <p></p>
-    </div>
-    <div class="education-ucb">
-      <img src="assets/ucb.png" alt="logo-ucb">
-    </div>
-    <div class="education-text">
-      <h3>Graduação em Engenharia de Software</h3>
-      <h3>Março 2025 - Dezembro 2028 (cursando)</h3>
-    </div>
-  </div>
+        <svg class="hero__defs" width="0" height="0" aria-hidden="true" focusable="false">
+          <filter id="hero-halftone" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+              <feFuncR type="linear" slope="24" intercept="-18.7"/>
+              <feFuncG type="linear" slope="24" intercept="-18.7"/>
+              <feFuncB type="linear" slope="24" intercept="-18.7"/>
+            </feComponentTransfer>
+            <feColorMatrix type="matrix" values="0 0 0 0 0.988  0 0 0 0 0.314  0 0 0 0 0  0.2126 0.7152 0.0722 0 0"/>
+          </filter>
+        </svg>
 
-  <div class="technologies padding reveal" id="technologies">
-    <h2>tecnologias</h2>
-    <div class="techno">
-      <div class="techno-box">
-        <img src="assets/technologies/html-5.svg" alt="html5">
-        <p>HTML5</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/css-3.svg" alt="css3">
-        <p>CSS3</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/javascript.svg" alt="javascript">
-        <p>JavaScript</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/c.svg" alt="c">
-        <p>C</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/git.svg" alt="git">
-        <p>Git</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/github.svg" alt="github">
-        <p>GitHub</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/postgresql.svg" alt="postgresql">
-        <p>Postgres</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/supabase-dark.svg" alt="supabase-dark">
-        <p>Supabase</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/figma.svg" alt="figma">
-        <p>Figma</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/n8n-color.svg" alt="n8n">
-        <p>N8N</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/illustrator.svg" alt="illustrator">
-        <p>Illustrator</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/photoshop.svg" alt="photoshop">
-        <p>Photoshop</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/premiere.svg" alt="premiere">
-        <p>Premiere</p>
-      </div><div class="techno-box">
-        <img src="assets/technologies/notion.svg" alt="notion">
-        <p>Notion</p>
-      </div>
-      </div>
-    </div>
+        <div class="hero__badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120" focusable="false">
+            <circle cx="60" cy="60" r="60" class="badge-bg"/>
+            <defs>
+              <path id="badge-circle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+            </defs>
+            <g class="badge-ring">
+              <text class="badge-text">
+                <textPath href="#badge-circle" textLength="266" lengthAdjust="spacing">role para ver os projetos ● role para ver os projetos ●</textPath>
+              </text>
+            </g>
+            <path class="badge-arrow" d="M60 44v30M48 63l12 12 12-12" fill="none" stroke-width="3" stroke-linecap="square"/>
+          </svg>
+        </div>
 
-    <div class="projects reveal" id="projects">
-      <h2>projetos</h2>
-      <div class="menu-wrapper">
-        <div class="menu">
-          <div class="card">
-            <img src="assets/projects/curiosidades-de-tecnologia.png" alt="">
-            <h3>Curiosidades Android</h3>
-            <p>site feito com base no curso de html e css do gustavo guanabara.</p>
-            <button><a href="https://higuinhoo.github.io/Curiosidades-Do-Android---Gustavo-Guanabara/" target="_blank">veja mais</a></button>
-          </div>
-          <div class="card">
-          <img src="assets/projects/logica-em-C.png" alt="">
-          <h3>Algorítmo em C</h3>
-          <p>Lógica de programação em C desenvolvida na faculdade</p>
-          <button><a href="https://github.com/higuinhoo/Estudos-da-linguagem-C" target="_blank">veja mais</a></button>
-          </div>
-          <div class="card">
-            <img src="assets/projects/osmam.png" alt="">
-            <h3>Assistente Osmam</h3>
-            <p>Landing page para um projeto da faculdade</p>
-            <button><a href="https://higuinhoo.github.io/landing-page-ai-assistant/" target="_blank">veja mais</a></button>
-          </div>
-          <div class="card">
-            <img src="assets/projects/rocketseat-project.png" alt="">
-            <h3>Portfolio iniciante</h3>
-            <p>Projeto feito com base no curso gratuito da rocketseat</p>
-            <button><a href="https://rocketseat-site.vercel.app/" target="_blank">veja mais</a></button>
-          </div>
-          <div class="card">
-            <img src="assets/projects/replica-apple.png" alt="">
-            <h3>Site da Apple</h3>
-            <p>Réplica do site da Apple</p>
-            <button><a href="https://higuinhoo.github.io/Apple-Replica/" target="_blank">veja mais</a></button>
-          </div>
-          <div class="card">
-            <img src="assets/projects/ferramenta-certa.png" alt="">
-            <h3>Ferramenta Certa</h3>
-            <p>Simulador de APP de empréstimo de ferramentas entre vizinhos</p>
-            <button><a href="https://f-certa.vercel.app/" target="_blank">veja mais</a></button>
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__word">Higor</span>
+          <span class="hero__word">Samuel</span>
+        </h1>
+
+        <div class="hero__foot">
+          <p class="hero__lead">
+            <span class="hero__role">Web Developer</span>
+            Estudante de Engenharia de Software na Universidade Católica de Brasília, transformando ideias em projetos reais.
+          </p>
+          <div class="hero__actions">
+            <a class="pill pill--solid" href="#projeto-doce-docer">Ver projeto principal</a>
+            <a class="pill pill--ghost" href="#contact">Falar comigo</a>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-  <div class="contact-me" id="contact">  
-      <h2>me contate</h2>
-      <div class="contact-me-icons">
-        <a href="https://github.com/higuinhoo" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 20 20"><path fill="#000000" d="M20 10.25c0 2.234-.636 4.243-1.908 6.027c-1.271 1.784-2.914 3.018-4.928 3.703c-.234.045-.406.014-.514-.093a.539.539 0 0 1-.163-.4V16.67c0-.863-.226-1.495-.677-1.895a8.72 8.72 0 0 0 1.335-.24c.394-.107.802-.28 1.223-.52a3.66 3.66 0 0 0 1.055-.888c.282-.352.512-.819.69-1.402c.178-.583.267-1.252.267-2.008c0-1.077-.343-1.994-1.028-2.75c.32-.81.286-1.717-.105-2.723c-.243-.08-.594-.03-1.054.147a6.94 6.94 0 0 0-1.198.587l-.495.32a9.03 9.03 0 0 0-2.5-.346a9.03 9.03 0 0 0-2.5.347a11.52 11.52 0 0 0-.553-.36c-.23-.143-.593-.314-1.088-.514c-.494-.2-.868-.26-1.12-.18c-.381 1.005-.412 1.912-.09 2.722c-.686.756-1.03 1.673-1.03 2.75c0 .756.09 1.423.268 2.002c.178.578.406 1.045.683 1.401a3.53 3.53 0 0 0 1.048.894c.421.24.83.414 1.224.52c.395.108.84.188 1.335.241c-.347.32-.56.779-.638 1.375a2.539 2.539 0 0 1-.586.2a3.597 3.597 0 0 1-.742.067c-.287 0-.57-.096-.853-.287c-.282-.192-.523-.47-.723-.834a2.133 2.133 0 0 0-.631-.694c-.256-.178-.471-.285-.645-.32l-.26-.04c-.182 0-.308.02-.378.06c-.07.04-.09.09-.065.153a.738.738 0 0 0 .117.187a.961.961 0 0 0 .17.16l.09.066c.192.09.38.259.567.508c.187.249.324.476.41.68l.13.307c.113.338.304.612.574.821c.269.21.56.343.872.4c.312.058.614.09.905.094c.29.004.532-.011.723-.047l.299-.053c0 .338.002.734.007 1.188l.006.72c0 .16-.056.294-.17.4c-.112.108-.286.139-.52.094c-2.014-.685-3.657-1.92-4.928-3.703C.636 14.493 0 12.484 0 10.25c0-1.86.447-3.574 1.341-5.145a10.083 10.083 0 0 1 3.64-3.73A9.6 9.6 0 0 1 10 0a9.6 9.6 0 0 1 5.02 1.375a10.083 10.083 0 0 1 3.639 3.73C19.553 6.675 20 8.391 20 10.25Z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/higorsamuell/" target="_blank">
-        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 256 256"><g fill="none"><rect width="256" height="256" fill="#fff" rx="60"/><rect width="256" height="256" fill="#0A66C2" rx="60"/><path fill="#fff" d="M184.715 217.685h29.27a4 4 0 0 0 4-3.999l.015-61.842c0-32.323-6.965-57.168-44.738-57.168c-14.359-.534-27.9 6.868-35.207 19.228a.32.32 0 0 1-.595-.161V101.66a4 4 0 0 0-4-4h-27.777a4 4 0 0 0-4 4v112.02a4 4 0 0 0 4 4h29.268a4 4 0 0 0 4-4v-55.373c0-15.657 2.97-30.82 22.381-30.82c19.135 0 19.383 17.916 19.383 31.834v54.364a4 4 0 0 0 4 4ZM38 59.627c0 11.865 9.767 21.627 21.632 21.627c11.862-.001 21.623-9.769 21.623-21.631C81.253 47.761 71.491 38 59.628 38C47.762 38 38 47.763 38 59.627Zm6.959 158.058h29.307a4 4 0 0 0 4-4V101.66a4 4 0 0 0-4-4H44.959a4 4 0 0 0-4 4v112.025a4 4 0 0 0 4 4Z"/></g><a href="https://www.linkedin.com/in/higorsamuell/" target="_blank"></a></svg>
-        </a>
-        <a href="mailto:higorsamuel.dev@gmail.com" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 256 193"><path fill="#4285F4" d="M58.182 192.05V93.14L27.507 65.077L0 49.504v125.091c0 9.658 7.825 17.455 17.455 17.455h40.727Z"/><path fill="#34A853" d="M197.818 192.05h40.727c9.659 0 17.455-7.826 17.455-17.455V49.505l-31.156 17.837l-27.026 25.798v98.91Z"/><path fill="#EA4335" d="m58.182 93.14l-4.174-38.647l4.174-36.989L128 69.868l69.818-52.364l4.669 34.992l-4.669 40.644L128 145.504z"/><path fill="#FBBC04" d="M197.818 17.504V93.14L256 49.504V26.231c0-21.585-24.64-33.89-41.89-20.945l-16.292 12.218Z"/><path fill="#C5221F" d="m0 49.504l26.759 20.07L58.182 93.14V17.504L41.89 5.286C24.61-7.66 0 4.646 0 26.23v23.273Z"/></svg>
-        </a>
-        <a href="http://wa.me/5561981523295" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 256 258"><defs><linearGradient id="logosWhatsappIcon0" x1="50%" x2="50%" y1="100%" y2="0%"><stop offset="0%" stop-color="#1FAF38"/><stop offset="100%" stop-color="#60D669"/></linearGradient><linearGradient id="logosWhatsappIcon1" x1="50%" x2="50%" y1="100%" y2="0%"><stop offset="0%" stop-color="#F9F9F9"/><stop offset="100%" stop-color="#FFF"/></linearGradient></defs><path fill="url(#logosWhatsappIcon0)" d="M5.463 127.456c-.006 21.677 5.658 42.843 16.428 61.499L4.433 252.697l65.232-17.104a122.994 122.994 0 0 0 58.8 14.97h.054c67.815 0 123.018-55.183 123.047-123.01c.013-32.867-12.775-63.773-36.009-87.025c-23.23-23.25-54.125-36.061-87.043-36.076c-67.823 0-123.022 55.18-123.05 123.004"/><path fill="url(#logosWhatsappIcon1)" d="M1.07 127.416c-.007 22.457 5.86 44.38 17.014 63.704L0 257.147l67.571-17.717c18.618 10.151 39.58 15.503 60.91 15.511h.055c70.248 0 127.434-57.168 127.464-127.423c.012-34.048-13.236-66.065-37.3-90.15C194.633 13.286 162.633.014 128.536 0C58.276 0 1.099 57.16 1.071 127.416Zm40.24 60.376l-2.523-4.005c-10.606-16.864-16.204-36.352-16.196-56.363C22.614 69.029 70.138 21.52 128.576 21.52c28.3.012 54.896 11.044 74.9 31.06c20.003 20.018 31.01 46.628 31.003 74.93c-.026 58.395-47.551 105.91-105.943 105.91h-.042c-19.013-.01-37.66-5.116-53.922-14.765l-3.87-2.295l-40.098 10.513l10.706-39.082Z"/><path fill="#ffffff" d="M96.678 74.148c-2.386-5.303-4.897-5.41-7.166-5.503c-1.858-.08-3.982-.074-6.104-.074c-2.124 0-5.575.799-8.492 3.984c-2.92 3.188-11.148 10.892-11.148 26.561c0 15.67 11.413 30.813 13.004 32.94c1.593 2.123 22.033 35.307 54.405 48.073c26.904 10.609 32.379 8.499 38.218 7.967c5.84-.53 18.844-7.702 21.497-15.139c2.655-7.436 2.655-13.81 1.859-15.142c-.796-1.327-2.92-2.124-6.105-3.716c-3.186-1.593-18.844-9.298-21.763-10.361c-2.92-1.062-5.043-1.592-7.167 1.597c-2.124 3.184-8.223 10.356-10.082 12.48c-1.857 2.129-3.716 2.394-6.9.801c-3.187-1.598-13.444-4.957-25.613-15.806c-9.468-8.442-15.86-18.867-17.718-22.056c-1.858-3.184-.199-4.91 1.398-6.497c1.431-1.427 3.186-3.719 4.78-5.578c1.588-1.86 2.118-3.187 3.18-5.311c1.063-2.126.531-3.986-.264-5.579c-.798-1.593-6.987-17.343-9.819-23.64"/></svg>
-        </a>
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section__inner">
+        <h2 class="section-title" id="projects-title">projetos</h2>
+
+        <div class="project-list">
+          <article class="project project--featured" id="projeto-doce-docer">
+            <figure class="project__media">
+              <img src="assets/projects/doce-docer.png" alt="Captura da página inicial do site experimental Doce Docer, com doces finos sobre uma bandeja e o título Um doce jeito de celebrar" width="1440" height="950" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://higuinhoo.github.io/doce-docer/" target="_blank" rel="noopener noreferrer">Doce Docer<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Projeto experimental criado apenas como teste de design e desenvolvimento. A loja Doce Docer não comprou este site.</p>
+              <span class="project__cta" aria-hidden="true">Ver projeto experimental</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/curiosidades-de-tecnologia.png" alt="Captura da página inicial do site Curiosidades Android" width="1573" height="761" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://higuinhoo.github.io/Curiosidades-Do-Android---Gustavo-Guanabara/" target="_blank" rel="noopener noreferrer">Curiosidades Android<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Site feito com base no curso de HTML e CSS do Gustavo Guanabara.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/logica-em-C.png" alt="Captura do repositório Estudos da linguagem C no GitHub" width="1885" height="900" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://github.com/higuinhoo/Estudos-da-linguagem-C" target="_blank" rel="noopener noreferrer">Algoritmo em C<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Lógica de programação em C desenvolvida na faculdade.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/osmam.png" alt="Captura da landing page do Assistente Osmam" width="1571" height="759" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://higuinhoo.github.io/landing-page-ai-assistant/" target="_blank" rel="noopener noreferrer">Assistente Osmam<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Landing page para um projeto da faculdade.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/rocketseat-project.png" alt="Captura do portfólio iniciante, com foto, links e botões sobre fundo escuro" width="1903" height="904" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://rocketseat-site.vercel.app/" target="_blank" rel="noopener noreferrer">Portfolio iniciante<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Projeto feito com base no curso gratuito da Rocketseat.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/replica-apple.png" alt="Captura da réplica do site da Apple com produtos sobre fundo preto" width="1572" height="764" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://higuinhoo.github.io/Apple-Replica/" target="_blank" rel="noopener noreferrer">Site da Apple<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Réplica do site da Apple.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="project__media">
+              <img src="assets/projects/ferramenta-certa.png" alt="Captura da tela inicial do simulador de app Ferramenta Certa" width="1895" height="905" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">
+                <a href="https://f-certa.vercel.app/" target="_blank" rel="noopener noreferrer">Ferramenta Certa<span class="visually-hidden"> (abre em nova aba)</span></a>
+              </h3>
+              <p class="project__text">Simulador de app de empréstimo de ferramentas entre vizinhos.</p>
+              <span class="project__cta" aria-hidden="true">veja mais</span>
+            </div>
+          </article>
+        </div>
       </div>
-      <h3>quer trabalhar em um projeto ou apenas bater um papo? entre em contato!</h3>
-      <p>higorsamuel.dev@gmail.com</p>
-      <p>+55 61 98152-3295</p>
+    </section>
+
+    <section class="section section--limestone about" id="about-me" aria-labelledby="about-title">
+      <div class="section__inner split">
+        <figure class="about__photo">
+          <img src="assets/me-desktop.png" alt="Retrato de Higor Samuel" width="361" height="491" loading="lazy" decoding="async">
+        </figure>
+        <div class="about__text">
+          <h2 class="section-title" id="about-title">sobre mim</h2>
+          <p class="about__lead">Meu nome é Higor Samuel e estudo Engenharia de Software na Universidade Católica de Brasília.</p>
+          <p class="about__body">Sou apaixonado por tecnologia e estou sempre em busca de aprender coisas novas. Aprendo rápido, entrego com confiança e adoro transformar ideias em projetos reais. Gosto de colaborar com outras pessoas e de enfrentar desafios que me ajudam a crescer como desenvolvedor.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education" aria-labelledby="education-title">
+      <div class="section__inner split">
+        <h2 class="section-title education__title" id="education-title">formação</h2>
+        <div class="education__body">
+          <h3 class="education__degree">Graduação em Engenharia de Software</h3>
+          <div class="education__school">
+            <img src="assets/ucb.png" alt="Logo da Universidade Católica de Brasília" width="200" height="200" loading="lazy" decoding="async">
+            <div>
+              <p class="education__name">Universidade Católica de Brasília - UCB</p>
+              <p class="education__period"><time datetime="2025-03">Março 2025</time> - <time datetime="2028-12">Dezembro 2028</time> (cursando)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--limestone technologies" id="technologies" aria-labelledby="technologies-title">
+      <div class="section__inner">
+        <h2 class="section-title" id="technologies-title">tecnologias</h2>
+        <ul class="stack">
+          <li><img src="assets/technologies/html-5.svg" alt="" width="48" height="48" loading="lazy"><span>HTML5</span></li>
+          <li><img src="assets/technologies/css-3.svg" alt="" width="48" height="48" loading="lazy"><span>CSS3</span></li>
+          <li><img src="assets/technologies/javascript.svg" alt="" width="48" height="48" loading="lazy"><span>JavaScript</span></li>
+          <li><img src="assets/technologies/c.svg" alt="" width="48" height="48" loading="lazy"><span>C</span></li>
+          <li><img src="assets/technologies/git.svg" alt="" width="48" height="48" loading="lazy"><span>Git</span></li>
+          <li><img src="assets/technologies/github.svg" alt="" width="48" height="48" loading="lazy"><span>GitHub</span></li>
+          <li><img src="assets/technologies/postgresql.svg" alt="" width="48" height="48" loading="lazy"><span>Postgres</span></li>
+          <li><img src="assets/technologies/supabase-dark.svg" alt="" width="48" height="48" loading="lazy"><span>Supabase</span></li>
+          <li><img src="assets/technologies/figma.svg" alt="" width="48" height="48" loading="lazy"><span>Figma</span></li>
+          <li><img src="assets/technologies/n8n-color.svg" alt="" width="48" height="48" loading="lazy"><span>N8N</span></li>
+          <li><img src="assets/technologies/illustrator.svg" alt="" width="48" height="48" loading="lazy"><span>Illustrator</span></li>
+          <li><img src="assets/technologies/photoshop.svg" alt="" width="48" height="48" loading="lazy"><span>Photoshop</span></li>
+          <li><img src="assets/technologies/premiere.svg" alt="" width="48" height="48" loading="lazy"><span>Premiere</span></li>
+          <li><img src="assets/technologies/notion.svg" alt="" width="48" height="48" loading="lazy"><span>Notion</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="section__inner">
+        <h2 class="contact__title" id="contact-title">Quer trabalhar em um projeto ou apenas bater um papo?</h2>
+        <p class="contact__lead">Entre em contato!</p>
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">e-mail</span>
+            <a href="mailto:higorsamuel.dev@gmail.com">higorsamuel.dev@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact__label">WhatsApp</span>
+            <a href="https://wa.me/5561981523295" target="_blank" rel="noopener noreferrer">+55 61 98152-3295<span class="visually-hidden"> (abre em nova aba)</span></a>
+          </li>
+          <li>
+            <span class="contact__label">GitHub</span>
+            <a href="https://github.com/higuinhoo" target="_blank" rel="noopener noreferrer">github.com/higuinhoo<span class="visually-hidden"> (abre em nova aba)</span></a>
+          </li>
+          <li>
+            <span class="contact__label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/higorsamuell/" target="_blank" rel="noopener noreferrer">linkedin.com/in/higorsamuell<span class="visually-hidden"> (abre em nova aba)</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__name">Higor Samuel</p>
+      <div class="site-footer__meta">
+        <p>© 2025 Higor Samuel. Todos os direitos reservados.</p>
+        <a href="#top">Voltar ao topo</a>
+      </div>
     </div>
-
-
-    <footer>
-      <p>© 2025 Higor Samuel. Todos os direitos reservados.</p>
-    </footer>
-
+  </footer>
 
   <script src="main.js"></script>
 </body>
